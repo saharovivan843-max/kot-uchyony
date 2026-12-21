@@ -28,7 +28,12 @@
 <div class="field" id="addressField"><label for="address">Адрес доставки</label><input id="address" placeholder="Улица, дом, квартира"></div><div class="field hidden" id="storeField"><label for="store">Магазин для самовывоза</label><select id="store"><option>ул. Менжинского, 3 (за гимназией №4)</option><option>ул. 3-я Рыбацкая, 7А (около школы №19)</option></select></div>
 <div class="field"><label for="date">Желаемая дата</label><input id="date" type="date"></div><div class="field"><label for="time">Желаемое время</label><select id="time"><option>10:00–12:00</option><option>12:00–14:00</option><option>14:00–16:00</option><option>16:00–18:00</option><option>18:00–20:00</option></select></div>
 <div class="field"><label>Оплата</label><div class="choice"><label><input type="radio" name="pay" value="При получении" checked> При получении</label><label><input type="radio" name="pay" value="Т-Банк"> Т-Банк</label><label><input type="radio" name="pay" value="Сбербанк"> Сбербанк</label></div></div><div class="field"><label for="comment">Комментарий</label><textarea id="comment" rows="2" placeholder="Пожелания к заказу"></textarea></div><button class="primary" id="orderBtn">Сформировать заказ</button><p class="note">Оплата картой пока не подключена: выбор Т-Банка или Сбербанка отмечает предпочтительный способ, но не списывает деньги.</p></section>
-<section class="storesbox" id="stores"><div class="sectionhead" style="margin:0 0 12px"><h2>Наши магазины</h2></div><div class="stores"><div class="store"><b>📍 Менжинского, 3</b>За гимназией №4</div><div class="store"><b>📍 3-я Рыбацкая, 7А</b>Около школы №19</div></div></section>
+<section class="storesbox" id="stores"><div class="sectionhead" style="margin:0 0 12px"><h2>Наши магазины</h2></div><div class="stores">
+  <div class="store">
+    <b>📍 Менжинского, 3</b>
+    За гимназией №4
+  </div>
+</div></section>
 </main><footer class="footer">КОТ УЧЁНЫЙ · заботимся о качестве товаров и ваших предпочтениях</footer>
 <nav class="bottomnav"><a href="#catalog"><span>⌕</span>Каталог</a><a href="#promo"><span>✦</span>Акции</a><a href="#cartSection"><span>🛒</span>Корзина</a><a href="#stores"><span>⌂</span>Магазины</a></nav><div class="toast" id="toast"></div>
 <script>
